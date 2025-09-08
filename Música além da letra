@@ -1,0 +1,77 @@
+music-alem-da-letra/
+├─ package.json
+├─ next.config.js
+├─ tailwind.config.js
+├─ postcss.config.js
+├─ pages/
+│   └─ index.tsx
+├─ styles/
+│   └─ globals.css
+└─ components/
+    ├─ Button.tsx
+    ├─ Card.tsx
+    ├─ Tabs.tsx
+    └─ StringViz.tsx
+*/
+
+// package.json
+{
+  "name": "music-alem-da-letra",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "framer-motion": "^10.12.16",
+    "lucide-react": "^0.253.0",
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.3.0",
+    "typescript": "^5.2.0"
+  }
+}
+
+// tailwind.config.js
+module.exports = {
+  content: ["./pages/**/*.{js,ts,jsx,tsx}", "./components/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+};
+
+// postcss.config.js
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+};
+
+// pages/index.tsx
+// (Copie todo o código que criei anteriormente, incluindo o JSX do site e o StringViz)
+
+// styles/globals.css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+// components/Button.tsx
+export { Button } from "@/components/ui/button";
+
+// components/Card.tsx
+export { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+
+// components/Tabs.tsx
+export { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+
+// components/StringViz.tsx
